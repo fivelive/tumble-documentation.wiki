@@ -1,0 +1,1 @@
+The app settings can be configured in ```/client/imports/app/app-settings.ts```
