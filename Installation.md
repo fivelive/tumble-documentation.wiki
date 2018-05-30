@@ -4,7 +4,8 @@ npm install
 ```
 
 Then run:   
-```meteor npm install --save bcrypt```  
+```meteor npm install --save bcrypt```     
+   
 Finally run:
 ```
 npm start 
