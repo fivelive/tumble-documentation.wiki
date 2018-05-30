@@ -18,5 +18,5 @@ Follow steps in order to create your own table theme:
 1. In ```/client/theme.scss```, add a new entry to the ```$table-themes``` map.   
    (Copy paste an existing entry and modify it).   
 
-2. Apply class to parent <div> of <p-table>.
+2. Apply class to parent ```<div>``` of ```<p-table>```.
    (That class must be the key of the theme entry you added in ```$table-themes```).
