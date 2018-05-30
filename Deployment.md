@@ -15,7 +15,7 @@ Lets compile the ```ngx-clipboard``` module as an example:
 
 ### Deployment
 
-##### AOT
+#### AOT
 
 In order to deploy in AOT mode run:
 ```
