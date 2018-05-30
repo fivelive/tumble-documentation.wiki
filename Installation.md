@@ -8,7 +8,5 @@ Then run:
    
 Finally run:
 ```
-npm start 
+meteor run 
 ```
-or
-```meteor run```
