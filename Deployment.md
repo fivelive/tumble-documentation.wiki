@@ -2,9 +2,9 @@
 
 ### Compilation
 
-Some third parties don't have a commonjs bundle, and might require a manual compilation.
-In order to solve that issue, compile specific module with babel.
-Lets compile the ```ngx-clipboard``` module as an example:
+Some third parties don't have a commonjs bundle, and might require a manual compilation.   
+In order to solve that issue, compile specific module with babel.   
+Lets compile the ```ngx-clipboard``` module as an example:   
 
 1. ```npm install --save babel-cli babel-preset-es2015```
 2. Add a npm script in package.json in "scripts" scope.   
