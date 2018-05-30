@@ -3,8 +3,11 @@ First run:
 npm install
 ```
 
+Then run: 
+```meteor npm install --save bcrypt```  
 Finally run:
 ```
 npm start 
 ```
-(this will run ```meteor run```).
+or
+```meteor run```
