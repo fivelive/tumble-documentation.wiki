@@ -13,7 +13,9 @@ Lets compile the ```ngx-clipboard``` module as an example:
 3. Run ```npm run compile_ngx-clipboard``` and babel will compile the targeted js files.
 4. Ready to deploy
 
-### AOT
+### Deployment
+
+##### AOT
 
 In order to deploy in AOT mode run:
 ```
