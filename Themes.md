@@ -13,7 +13,7 @@ Tumble theme is totally customizable, here is a guide to build your own theme.
 # Table Themes
 
 Tables are entirely themeable using a css class.
-follow following steps in order to create your table theme.
+Follow steps in order to create your table theme:
 
 1. In ```/client/theme.scss```, add a new entry to the ```$table-themes``` map.   
    (Copy paste an existing entry and modify it).   
