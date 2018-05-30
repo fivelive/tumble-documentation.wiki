@@ -1,12 +1,13 @@
-First run:
+1. First run:
 ```
 npm install
 ```
 
-Then run:   
+2. Then run:   
 ```meteor npm install --save bcrypt```     
    
-Finally run:
+3. Finally run:
 ```
 meteor run 
-```
+```      
+4. Your app is now running at: http://localhost:3000/
