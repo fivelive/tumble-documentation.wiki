@@ -14,7 +14,7 @@ Lets compile the ```ngx-clipboard``` module as an example:
 4. Ready to deploy
 
 ### Settings.json
-In order to deploy on Galaxy, you will need to configure your MONGO_URL in your settings json file.
+In order to deploy on Galaxy, you will need to configure your MONGO_URL in your settings.json file.
 Check out this [guide](https://galaxy-guide.meteor.com/deploy-guide.html#settings-create) to configure your MONGO_URL properly.
 
 ### Deployment
